@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="entire-form">
+      <div class="content-1">
+        <div class="image-container-one">
+          <img
+            class="grennary-image"
+            src="https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774"
+            alt=""
+          />
+        </div>
+
+        <div class="image-container-two">
+          <div class="odin-logo-container">
+            <img
+              class="odin-logo"
+              src="https://cdn.statically.io/gh/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png"
+              alt=""
+            />
+            <p>Odin</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content2">
+        <div class="form-content-information">
+          <div class="dummy-content">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste ut
+            voluptatem consequatur et? Minus eligendi nobis ipsam, error
+            aspernatur, ex, pariatur ipsum aperiam excepturi impedit autem
+            explicabo eum laborum illum? Impedit rem nam hic laudantium labore
+            repellat? Reprehenderit distinctio optio id sapiente doloribus
+            consequuntur porro earum. Optio perferendis ipsam tempora doloremque
+            ullam vel, iste obcaecati ab rerum at atque exercitationem quaerat
+            est suscipit dicta fugit accusamus harum repudiandae iure soluta!
+            Totam aperiam quos aliquid a. Eius repellendus earum explicabo
+            dolorem eaque, dolorum temporibus incidunt perspiciatis accusantium?
+            Alias, vel ipsum minima quisquam quam optio? Odit qui blanditiis
+            iusto, id amet tempora!
+          </div>
+          <form action="">
+            <h3 class="condition"></h3>
+            <div class="form-content">
+              <div class="first_Name">
+                <label for="firstName">First Name :</label>
+                <br />
+                <input type="text" name="" id="firstName" />
+              </div>
+
+              <div class="last_Name">
+                <label for="lastName">Last Name :</label>
+                <br />
+                <input type="text" name="" id="lastName" />
+              </div>
+
+              <div class="email">
+                <label for="email-address">Email :</label>
+                <br />
+                <input type="email" name="" id="email-address" />
+              </div>
+
+              <div class="phoneNumber">
+                <label for="phone-number">Phone Number : </label>
+                <br />
+                <input type="number" name="" id="phone-number" />
+              </div>
+
+              <div class="password">
+                <label for="user-password">Password : </label>
+                <br />
+                <div class="password-container">
+                  <input type="password" name="" id="user-password" />
+                  <button class="eye-logo" type="button">
+                    <i class="fa-solid fa-eye-slash"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="password">
+                <label for="user-confirm-password">Confirm Password : </label>
+                <br />
+
+                <div class="password-container">
+                  <input type="password" name="" id="user-confirm-password" />
+                  <button class="eye-logo-confirm-password" type="button">
+                    <i class="fa-solid fa-eye-slash"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <p class="password-matched"></p>
+            <p class="password-checker"></p>
+
+            <p class="passwordSuggestion">
+              Your password should contain : (a-z), (A-Z), (0-9), (!@#$&*)
+            </p>
+            <div class="submitBtn">
+              <button id="submit">Create Account</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="account-created-removal">
+        <div class="user-account">
+          <p>You have created your new account</p>
+          <br />
+          <p class="userName"></p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.entire-form {
+  display: flex;
+}
+
+.image-container-one {
+  width: 100%;
+}
+
+.content-1 {
+  width: 33%;
+}
+
+.content2 {
+  width: 67%;
+  background-color: white;
+}
+
+.image-container-two {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  background-color: #00000063;
+  color: white;
+  padding: 0.5rem;
+  font-size: 5vmin;
+  top: 0;
+  position: absolute;
+  width: 33%;
+}
+
+.odin-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.grennary-image {
+  width: 100%;
+  position: relative;
+  height: 47rem;
+}
+
+.odin-logo {
+  width: 15%;
+}
+
+.condition,
+.password-checker {
+  margin: 1rem 0;
+}
+
+.form-content {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: whitesmoke;
+  box-shadow: 2px 0px 5px 1px gray;
+  border-radius: 1rem;
+  margin: 1rem 0;
+  justify-content: space-around;
+}
+
+.first_Name,
+.last_Name,
+.email,
+.phoneNumber,
+.password {
+  margin: 2rem 4rem;
+}
+
+.password-container {
+  border: 1px solid black;
+}
+
+#user-password,
+#user-confirm-password {
+  border: none;
+  outline: none;
+}
+
+.eye-logo,
+.eye-logo-confirm-password {
+  border: none;
+}
+
+input {
+  padding: 0.2rem;
+}
+
+.dummy-content {
+  margin: 1rem 0;
+  width: 90%;
+  text-align: justify;
+}
+
+.form-content-information {
+  margin: 0 1rem;
+}
+
+#submit {
+  margin-left: 1rem;
+  margin-top: 1rem;
+  background: #596d48;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  width: 30%;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.password-matched {
+  font-size: 15px;
+  color: red;
+}
+
+.content2removal {
+  display: none;
+}
+
+.account-created-removal {
+  display: none;
+}
+
+.account-created {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  width: 67%;
+}
+
+@media (min-width: 300px) and (max-width: 550px) {
+  .entire-form {
+    display: block;
+  }
+  .grennary-image {
+    width: 100%;
+    position: relative;
+    height: 12rem;
+    object-fit: cover;
+  }
+
+  .image-container-two {
+    width: 100%;
+  }
+  .content-1,
+  .content2 {
+    width: 100%;
+  }
+  .form-content-information {
+    padding: 1rem;
+  }
+
+  .dummy-content {
+    margin: 0;
+  }
+  .first_Name,
+  .last_Name,
+  .email,
+  .phoneNumber,
+  .password {
+    margin: 1rem 2rem;
+  }
+  .account-created {
+    width: 100%;
+    position: fixed;
+    inset: 0;
+  }
+
+  .form-content {
+    justify-content: start;
+  }
+
+  #submit {
+    width: 40%;
+  }
+}
+@media (min-width: 550px) and (max-width: 850px) {
+  .dummy-content {
+    margin: 1rem 0;
+  }
+
+  .form-content {
+    justify-content: space-between;
+  }
+
+  .first_Name,
+  .last_Name,
+  .email,
+  .phoneNumber,
+  .password {
+    margin: 1rem 1rem;
+  }
+}
+
+@media (min-width: 850px) and (max-width: 950px) {
+  .first_Name,
+  .last_Name,
+  .email,
+  .phoneNumber,
+  .password {
+    margin: 2rem 3rem;
+  }
+  .form-content {
+    justify-content: space-around;
+  }
+}
